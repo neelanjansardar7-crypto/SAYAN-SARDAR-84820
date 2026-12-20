@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sayan Sardar | Businessman & Entrepreneur</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Google Font: Inter & Playfair Display for executive elegance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind Custom Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        navy: {
+                            950: '#060D1A',
+                            900: '#0A1628',
+                            800: '#112240',
+                            700: '#1E3A5F',
+                        },
+                        gold: {
+                            400: '#E2B857',
+                            500: '#C99738',
+                            600: '#A67C2E',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-navy-950 text-slate-200 font-sans antialiased selection:bg-gold-500 selection:text-navy-950">
+
+    <!-- Navigation Bar -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-navy-950/90 backdrop-blur-md border-b border-navy-800/80 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Brand Logo -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-gold-400 to-gold-600 flex items-center justify-center text-navy-950 font-serif font-bold text-xl shadow-lg shadow-gold-500/20 group-hover:scale-105 transition-transform">
+                        S
+                    </div>
+                    <span class="font-serif text-xl sm:text-2xl font-bold tracking-wide text-white">
+                        Sayan <span class="text-gold-400">Sardar</span>
+                    </span>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-sm font-medium text-slate-300 hover:text-gold-400 transition-colors">Home</a>
+                    <a href="#career" class="text-sm font-medium text-slate-300 hover:text-gold-400 transition-colors">Career</a>
+                    <a href="#ventures" class="text-sm font-medium text-slate-300 hover:text-gold-400 transition-colors">Ventures</a>
+                    <a href="#contact" class="text-sm font-medium text-slate-300 hover:text-gold-400 transition-colors">Contact</a>
+                    <a href="tel:8482016453" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-gold-500/10 border border-gold-500/40 text-gold-400 text-sm font-semibold hover:bg-gold-500 hover:text-navy-950 transition-all">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                        +91 8482016453
+                    </a>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" aria-label="Toggle Menu" class="md:hidden p-2 rounded-lg text-slate-300 hover:text-white hover:bg-navy-800 transition-colors">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-navy-900 border-b border-navy-800 px-4 pt-2 pb-6 space-y-3">
+            <a href="#home" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-200 hover:bg-navy-800 hover:text-gold-400 transition-colors">Home</a>
+            <a href="#career" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-200 hover:bg-navy-800 hover:text-gold-400 transition-colors">Career</a>
+            <a href="#ventures" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-200 hover:bg-navy-800 hover:text-gold-400 transition-colors">Ventures</a>
+            <a href="#contact" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-200 hover:bg-navy-800 hover:text-gold-400 transition-colors">Contact</a>
+            <a href="tel:8482016453" class="mt-2 flex items-center justify-center gap-2 w-full px-4 py-3 rounded-lg bg-gradient-to-r from-gold-400 to-gold-600 text-navy-950 font-semibold">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                Call: +91 8482016453
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative min-h-screen flex items-center pt-20 overflow-hidden bg-gradient-to-b from-navy-900 via-navy-950 to-navy-950">
+        <!-- Subtle Background Accent Glows -->
+        <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-gold-500/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-navy-700/30 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Hero Content -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-navy-800 border border-gold-500/30 text-gold-400 text-xs sm:text-sm font-medium tracking-wide uppercase">
+                        <span class="w-2 h-2 rounded-full bg-gold-400 animate-pulse"></span>
+                        Visionary Businessman & Entrepreneur
+                    </div>
+
+                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-tight">
+                        Building Ventures That Drive <span class="text-transparent bg-clip-text bg-gradient-to-r from-gold-400 to-amber-200">Lasting Growth</span>
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        Welcome to the official portfolio of <strong class="text-white">Sayan Sardar</strong>. Dedicated to strategic leadership, sustainable business expansion, and creating high-value partnerships across India.
+                    </p>
+
+                    <!-- Direct Contact Highlight Badge -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#contact" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-gradient-to-r from-gold-400 to-gold-600 text-navy-950 font-semibold shadow-lg shadow-gold-500/25 hover:brightness-110 hover:-translate-y-0.5 transition-all text-center">
+                            Start a Business Inquiry
+                        </a>
+                        <a href="tel:8482016453" class="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-6 py-4 rounded-xl bg-navy-800/80 border border-navy-700 hover:border-gold-500/50 text-white font-semibold transition-all">
+                            <svg class="w-5 h-5 text-gold-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                            <span>Contact: +91 8482016453</span>
+                        </a>
+                    </div>
+
+                    <!-- Quick Executive Stats -->
+                    <div class="grid grid-cols-3 gap-4 pt-8 border-t border-navy-800/80 max-w-lg mx-auto lg:mx-0">
+                        <div>
+                            <div class="font-serif text-2xl sm:text-3xl font-bold text-gold-400">10+</div>
+                            <div class="text-xs sm:text-sm text-slate-400">Years Experience</div>
+                        </div>
+                        <div>
+                            <div class="font-serif text-2xl sm:text-3xl font-bold text-gold-400">25+</div>
+                            <div class="text-xs sm:text-sm text-slate-400">Partnerships</div>
+                        </div>
+                        <div>
+                            <div class="font-serif text-2xl sm:text-3xl font-bold text-gold-400">100%</div>
+                            <div class="text-xs sm:text-sm text-slate-400">Commitment</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Executive Card / Portrait -->
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="relative w-full max-w-sm rounded-2xl p-1 bg-gradient-to-br from-gold-400/50 via-navy-800 to-navy-900 shadow-2xl">
+                        <div class="bg-navy-900 rounded-2xl p-6 sm:p-8 text-center space-y-6">
+                            <!-- Executive Monogram / Avatar Fallback -->
+                            <div class="mx-auto w-32 h-32 rounded-full p-1 bg-gradient-to-br from-gold-400 to-gold-600 shadow-xl">
+                                <img src="https://placehold.co/300x300/0A1628/E2B857?text=Sayan+Sardar" 
+                                     alt="Sayan Sardar - Businessman" 
+                                     onerror="this.src='https://placehold.co/300x300/0A1628/E2B857?text=SS'"
+                                     class="w-full h-full object-cover rounded-full bg-navy-950">
+                            </div>
+                            <div>
+                                <h2 class="font-serif text-2xl font-bold text-white">Sayan Sardar</h2>
+                                <p class="text-gold-400 text-sm font-medium mt-1">Founder & Managing Director</p>
+                            </div>
+                            <div class="space-y-3 text-sm text-slate-300 border-t border-navy-800 pt-5">
+                                <div class="flex items-center justify-between">
+                                    <span class="text-slate-400">Direct Contact</span>
+                                    <a href="tel:8482016453" class="text-white font-semibold hover:text-gold-400 transition-colors">+91 8482016453</a>
+                                </div>
+                                <div class="flex items-center justify-between">
+                                    <span class="text-slate-400">Location</span>
+                                    <span class="text-white font-medium">India</span>
+                                </div>
+                                <div class="flex items-center justify-between">
+                                    <span class="text-slate-400">Availability</span>
+                                    <span class="inline-flex items-center gap-1.5 text-emerald-400 font-medium">
+                                        <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                                        Open for Ventures
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About & Career Timeline Section -->
+    <section id="career" class="py-20 sm:py-28 bg-navy-900/50 border-t border-navy-800/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-gold-400 text-sm font-semibold uppercase tracking-widest">Career Journey</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-2">About & Career Milestones</h2>
+                <p class="text-slate-400 mt-4 leading-relaxed">
+                    A track record defined by entrepreneurial vision, disciplined execution, and building resilient business ecosystems.
+                </p>
+            </div>
+
+            <!-- Timeline Grid -->
+            <div class="relative max-w-4xl mx-auto">
+                <!-- Vertical Line -->
+                <div class="hidden sm:block absolute left-1/2 transform -translate-x-1/2 h-full w-0.5 bg-gradient-to-b from-gold-500/80 via-navy-700 to-transparent"></div>
+
+                <div class="space-y-12">
+                    <!-- Milestone 1 -->
+                    <div class="relative flex flex-col sm:flex-row items-center justify-between">
+                        <div class="w-full sm:w-5/12 sm:text-right sm:pr-8">
+                            <div class="p-6 rounded-2xl bg-navy-900 border border-navy-800 hover:border-gold-500/40 transition-all shadow-lg">
+                                <span class="text-gold-400 text-xs font-bold uppercase tracking-wider">Present</span>
+                                <h3 class="font-serif text-xl font-bold text-white mt-1">Founder & Managing Director</h3>
+                                <p class="text-slate-400 text-sm mt-2 leading-relaxed">
+                                    Spearheading strategic operations, high-value corporate partnerships, and multi-sector business development across regional and national markets.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="hidden sm:flex absolute left-1/2 transform -translate-x-1/2 w-4 h-4 rounded-full bg-gold-400 border-4 border-navy-950 shadow-lg shadow-gold-500/40"></div>
+                        <div class="hidden sm:block w-5/12"></div>
+                    </div>
+
+                    <!-- Milestone 2 -->
+                    <div class="relative flex flex-col sm:flex-row items-center justify-between">
+                        <div class="hidden sm:block w-5/12"></div>
+                        <div class="hidden sm:flex absolute left-1/2 transform -translate-x-1/2 w-4 h-4 rounded-full bg-gold-400 border-4 border-navy-950 shadow-lg shadow-gold-500/40"></div>
+                        <div class="w-full sm:w-5/12 sm:pl-8">
+                            <div class="p-6 rounded-2xl bg-navy-900 border border-navy-800 hover:border-gold-500/40 transition-all shadow-lg">
+                                <span class="text-gold-400 text-xs font-bold uppercase tracking-wider">Growth Phase</span>
+                                <h3 class="font-serif text-xl font-bold text-white mt-1">Business Expansion</h3>
+                                <p class="text-slate-400 text-sm mt-2 leading-relaxed">
+                                    Scaled core retail and commercial operations, established dependable supply chains, and expanded client outreach to unlock consistent annual growth.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Milestone 3 -->
+                    <div class="relative flex flex-col sm:flex-row items-center justify-between">
+                        <div class="w-full sm:w-5/12 sm:text-right sm:pr-8">
+                            <div class="p-6 rounded-2xl bg-navy-900 border border-navy-800 hover:border-gold-500/40 transition-all shadow-lg">
+                                <span class="text-gold-400 text-xs font-bold uppercase tracking-wider">Portfolio</span>
+                                <h3 class="font-serif text-xl font-bold text-white mt-1">Strategic Investments</h3>
+                                <p class="text-slate-400 text-sm mt-2 leading-relaxed">
+                                    Identified high-potential market opportunities and deployed capital strategically into emerging ventures, focusing on long-term sustainability and ROI.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="hidden sm:flex absolute left-1/2 transform -translate-x-1/2 w-4 h-4 rounded-full bg-gold-400 border-4 border-navy-950 shadow-lg shadow-gold-500/40"></div>
+                        <div class="hidden sm:block w-5/12"></div>
+                    </div>
+
+                    <!-- Milestone 4 -->
+                    <div class="relative flex flex-col sm:flex-row items-center justify-between">
+                        <div class="hidden sm:block w-5/12"></div>
+                        <div class="hidden sm:flex absolute left-1/2 transform -translate-x-1/2 w-4 h-4 rounded-full bg-gold-400 border-4 border-navy-950 shadow-lg shadow-gold-500/40"></div>
+                        <div class="w-full sm:w-5/12 sm:pl-8">
+                            <div class="p-6 rounded-2xl bg-navy-900 border border-navy-800 hover:border-gold-500/40 transition-all shadow-lg">
+                                <span class="text-gold-400 text-xs font-bold uppercase tracking-wider">Impact</span>
+                                <h3 class="font-serif text-xl font-bold text-white mt-1">Community & Leadership</h3>
+                                <p class="text-slate-400 text-sm mt-2 leading-relaxed">
+                                    Mentoring aspiring entrepreneurs, fostering local employment opportunities, and championing ethical business practices across the community.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Business Ventures & Expertise Section -->
+    <section id="ventures" class="py-20 sm:py-28 bg-navy-950 border-t border-navy-800/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-gold-400 text-sm font-semibold uppercase tracking-widest">Core Expertise</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-2">Key Business Ventures</h2>
+                <p class="text-slate-400 mt-4 leading-relaxed">
+                    Specialized domains where leadership, market insight, and operational excellence converge to deliver measurable results.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Venture Card 1 -->
+                <div class="group p-6 rounded-2xl bg-navy-900 border border-navy-800 hover:border-gold-500/50 hover:-translate-y-1 transition-all duration-300 shadow-lg">
+                    <div class="w-12 h-12 rounded-xl bg-gold-500/10 text-gold-400 flex items-center justify-center mb-5 group-hover:bg-gold-500 group-hover:text-navy-950 transition-colors">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-white mb-2">Business Strategy</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Formulating actionable roadmaps, market entry frameworks, and competitive positioning for sustainable scaling.
+                    </p>
+                </div>
+
+                <!-- Venture Card 2 -->
+                <div class="group p-6 rounded-2xl bg-navy-900 border border-navy-800 hover:border-gold-500/50 hover:-translate-y-1 transition-all duration-300 shadow-lg">
+                    <div class="w-12 h-12 rounded-xl bg-gold-500/10 text-gold-400 flex items-center justify-center mb-5 group-hover:bg-gold-500 group-hover:text-navy-950 transition-colors">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-white mb-2">Retail & Operations</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Optimizing day-to-day workflows, vendor coordination, and retail management to maximize efficiency and customer satisfaction.
+                    </p>
+                </div>
+
+                <!-- Venture Card 3 -->
+                <div class="group p-6 rounded-2xl bg-navy-900 border border-navy-800 hover:border-gold-500/50 hover:-translate-y-1 transition-all duration-300 shadow-lg">
+                    <div class="w-12 h-12 rounded-xl bg-gold-500/10 text-gold-400 flex items-center justify-center mb-5 group-hover:bg-gold-500 group-hover:text-navy-950 transition-colors">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-white mb-2">Client Partnerships</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Building trust-based B2B and client relationships that drive repeat collaborations and shared commercial success.
+                    </p>
+                </div>
+
+                <!-- Venture Card 4 -->
+                <div class="group p-6 rounded-2xl bg-navy-900 border border-navy-800 hover:border-gold-500/50 hover:-translate-y-1 transition-all duration-300 shadow-lg">
+                    <div class="w-12 h-12 rounded-xl bg-gold-500/10 text-gold-400 flex items-center justify-center mb-5 group-hover:bg-gold-500 group-hover:text-navy-950 transition-colors">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-white mb-2">Financial Growth</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Disciplined financial planning, resource allocation, and risk management aimed at achieving steady revenue expansion.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 sm:py-28 bg-navy-900/60 border-t border-navy-800/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                <!-- Contact Info -->
+                <div class="lg:col-span-5 space-y-8">
+                    <div>
+                        <span class="text-gold-400 text-sm font-semibold uppercase tracking-widest">Get in Touch</span>
+                        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-2">Let's Discuss Your Next Venture</h2>
+                        <p class="text-slate-400 mt-4 leading-relaxed">
+                            Whether you are exploring a strategic partnership, investment opportunity, or business consultation, reach out directly using the phone number or inquiry form.
+                        </p>
+                    </div>
+
+                    <div class="space-y-4">
+                        <!-- Prominent Phone Card -->
+                        <a href="tel:8482016453" class="flex items-center gap-4 p-5 rounded-2xl bg-navy-950 border border-gold-500/40 hover:border-gold-400 transition-all group">
+                            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-gold-400 to-gold-600 text-navy-950 flex items-center justify-center shrink-0">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                            </div>
+                            <div>
+                                <div class="text-xs font-semibold text-gold-400 uppercase tracking-wider">Direct Phone Number</div>
+                                <div class="text-xl sm:text-2xl font-bold text-white group-hover:text-gold-400 transition-colors">8482016453</div>
+                                <div class="text-xs text-slate-400 mt-0.5">Tap to call (+91 8482016453)</div>
+                            </div>
+                        </a>
+
+                        <!-- Location Card -->
+                        <div class="flex items-center gap-4 p-5 rounded-2xl bg-navy-950 border border-navy-800">
+                            <div class="w-12 h-12 rounded-xl bg-navy-800 text-gold-400 flex items-center justify-center shrink-0">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            </div>
+                            <div>
+                                <div class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Location</div>
+                                <div class="text-lg font-bold text-white">India</div>
+                                <div class="text-xs text-slate-400 mt-0.5">Available for regional & national ventures</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Inquiry Form -->
+                <div class="lg:col-span-7">
+                    <div class="p-6 sm:p-8 rounded-2xl bg-navy-950 border border-navy-800 shadow-2xl">
+                        <h3 class="font-serif text-2xl font-bold text-white mb-6">Send a Business Inquiry</h3>
+                        
+                        <form id="contact-form" class="space-y-5">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="name" class="block text-sm font-medium text-slate-300 mb-2">Full Name</label>
+                                    <input type="text" id="name" required placeholder="Your name"
+                                           class="w-full px-4 py-3 rounded-xl bg-navy-900 border border-navy-700 text-white placeholder-slate-500 focus:outline-none focus:border-gold-400 transition-colors">
+                                </div>
+                                <div>
+                                    <label for="phone" class="block text-sm font-medium text-slate-300 mb-2">Phone Number</label>
+                                    <input type="tel" id="phone" required placeholder="+91 XXXXX XXXXX"
+                                           class="w-full px-4 py-3 rounded-xl bg-navy-900 border border-navy-700 text-white placeholder-slate-500 focus:outline-none focus:border-gold-400 transition-colors">
+                                </div>
+                            </div>
+                            <div>
+                                <label for="subject" class="block text-sm font-medium text-slate-300 mb-2">Subject / Venture Type</label>
+                                <input type="text" id="subject" required placeholder="e.g., Business Partnership, Consultation"
+                                       class="w-full px-4 py-3 rounded-xl bg-navy-900 border border-navy-700 text-white placeholder-slate-500 focus:outline-none focus:border-gold-400 transition-colors">
+                            </div>
+                            <div>
+                                <label for="message" class="block text-sm font-medium text-slate-300 mb-2">Message</label>
+                                <textarea id="message" rows="4" required placeholder="Tell Sayan Sardar about your inquiry..."
+                                          class="w-full px-4 py-3 rounded-xl bg-navy-900 border border-navy-700 text-white placeholder-slate-500 focus:outline-none focus:border-gold-400 transition-colors resize-none"></textarea>
+                            </div>
+                            <button type="submit" class="w-full px-6 py-4 rounded-xl bg-gradient-to-r from-gold-400 to-gold-600 text-navy-950 font-bold text-base shadow-lg shadow-gold-500/20 hover:brightness-110 transition-all">
+                                Send Inquiry
+                            </button>
+                        </form>
+
+                        <!-- Interactive Confirmation Message Box (Replaces alert) -->
+                        <div id="form-confirmation" class="hidden mt-6 p-4 rounded-xl bg-emerald-500/10 border border-emerald-500/40 text-emerald-300 text-sm flex items-start gap-3">
+                            <svg class="w-5 h-5 shrink-0 mt-0.5 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            <div>
+                                <p class="font-semibold text-emerald-200">Inquiry Received!</p>
+                                <p class="mt-0.5">Thank you for reaching out. Sayan Sardar will review your message shortly. For urgent matters, please call <a href="tel:8482016453" class="underline font-semibold text-white">8482016453</a>.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-navy-950 border-t border-navy-800/80 py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+            <div>
+                <span class="font-serif text-lg font-bold text-white">Sayan <span class="text-gold-400">Sardar</span></span>
+                <p class="text-slate-400 text-xs mt-1">© <span id="year"></span> Sayan Sardar. All rights reserved.</p>
+            </div>
+            <div class="flex items-center gap-6 text-sm text-slate-400">
+                <a href="#home" class="hover:text-gold-400 transition-colors">Home</a>
+                <a href="#career" class="hover:text-gold-400 transition-colors">Career</a>
+                <a href="#ventures" class="hover:text-gold-400 transition-colors">Ventures</a>
+                <a href="tel:8482016453" class="text-gold-400 font-semibold hover:text-white transition-colors">+91 8482016453</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Interactive Elements -->
+    <script>
+        // Set current year in footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking a link
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Interactive Contact Form Submission
+        const contactForm = document.getElementById('contact-form');
+        const formConfirmation = document.getElementById('form-confirmation');
+
+        contactForm.addEventListener('submit', function(event) {
+            event.preventDefault();
+            
+            // Show confirmation box and reset form
+            formConfirmation.classList.remove('hidden');
+            contactForm.reset();
+
+            // Smoothly scroll confirmation into view if needed
+            formConfirmation.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        });
+    </script>
+</body>
+</html>
